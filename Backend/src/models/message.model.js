@@ -20,7 +20,7 @@ const messageSchema = new mongoose.Schema({
     }
 },{
 
-    timestams: true
+    timestamps: true
 })
 
 const messageModel = mongoose.model("message" , messageSchema);

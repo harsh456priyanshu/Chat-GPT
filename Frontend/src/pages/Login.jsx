@@ -19,7 +19,7 @@ const Login = () => {
 
         console.log(form);
 
-        axios.post("http://localhost:3000/api/auth/login" , {
+        axios.post("https://chat-gpt-3ncj.onrender.com/api/auth/login" , {
             email: form.email,
             password: form.password
         },

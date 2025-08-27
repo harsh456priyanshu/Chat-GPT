@@ -114,11 +114,7 @@ Frontend
 Backend
 🟩 Node.js • ⚡ Express.js • 🍃 MongoDB • 🔒 JWT Auth • ⚫ Socket.IO
 
-🎥 Preview Demo
 
-📌 Add your screenshots or a demo video here:
-
-or upload a demo GIF of the chat in action here 🎬
 
 🤝 Contributing
 

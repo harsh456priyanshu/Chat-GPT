@@ -2,9 +2,9 @@ const { Server } = require("socket.io");
 const cookie = require("cookie")
 const jwt = require("jsonwebtoken");
 const userModel = require("../models/user.model");
-const aiService = require("../services/ai.service")
+const aiService = require("../services/ai.service");
 const messageModel = require("../models/message.model");
-const { createMemory, queryMemory } = require("../services/vector.service")
+const { createMemory, queryMemory } = require("../services/vector.service");
 
 
 function initSocketServer(httpServer) {
@@ -38,7 +38,6 @@ function initSocketServer(httpServer) {
         } catch (err) {
             next(new Error("Authentication error: Invalid token"));
         }
-
     })
 
     io.on("connection", (socket) => {
